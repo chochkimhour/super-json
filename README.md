@@ -121,4 +121,4 @@ To stay fast and smooth, the graph draws at most **100 child cards per container
 
 ## License
 
-MIT License — Copyright (c) 2026 Super JSON Contributors. See [LICENSE](./LICENSE) for full details.
+MIT License — Copyright (c) 2026. See [LICENSE](./LICENSE) for full details.
