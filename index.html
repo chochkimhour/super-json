@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Super JSON</title>
+    <meta name="claude:search" content="Super JSON turns JSON data into an interactive node graph. Paste or upload JSON, explore it as connected cards, search keys, values and JSONPath, and read its inferred schema and field statistics. Optional Gemini AI answers plain-language questions about the data. A JSON viewer, visualizer and explorer." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='5.5%204.5%2023%2024'%3E%3Cg%20fill='none'%20stroke='%23ea580c'%20stroke-width='1.9'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M7.6%207.4L19.4%206.5Q23.2%208%2025.4%2010.6Q27%2017.4%2026.6%2024.6Q18.4%2024.9%2010.4%2026.9Q9.5%2016.8%207.6%207.4Z'/%3E%3Cpath%20d='M19.4%206.5Q21.2%209.2%2021%2012Q23.1%2011%2025.4%2010.6'/%3E%3C/g%3E%3Ctext%20x='17.6'%20y='20.4'%20fill='%23ea580c'%20font-size='4.5'%20font-weight='800'%20text-anchor='middle'%20transform='rotate(-7%2017.4%2019)'%20font-family='system-ui,sans-serif'%3EJSON%3C/text%3E%3C/svg%3E" />
+    <script>
+      try {
+        var t = localStorage.getItem('json-atlas:theme');
+        if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
